@@ -15,8 +15,8 @@ The game shows a progress bar, gives feedback and explanations after each answer
 Clone the repository using Git and enter the project directory:
 
 ```sh
- git clone https://github.com/asishRana14/test-app.git
- cd test-app
+git clone https://github.com/asishRana14/test-app.git
+cd test-app
 ```
 
 **The checked-in layout does not run as-is.** `index.js` imports three modules from `src/` and reads the question bank from `data/questions.json`, but `main` stores all four files at the root. To try the game without changing the source, make local copies at the expected paths. From the project root, in a POSIX-compatible shell:
